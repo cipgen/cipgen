@@ -1,6 +1,3 @@
-Here's the text converted into GitHub Markdown format. You can copy the following markdown and paste it into your GitHub repository:
-
-```markdown
 # Shkvarenko Yuriy
 ### DevOps Engineer/Senior System Administrator
 **Location:** Cobourg, ON, Canada  
