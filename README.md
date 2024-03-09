@@ -77,13 +77,13 @@ Experienced system administrator/DevOps with 10 years of practical experience in
 ## Education & Training
 
 **Certificates:**
-- 2006 - Designing Security for a Microsoft Windows Server 2003 Network.
-- 2006 - Implementing and Administering Security in a Microsoft Windows Server 2003 Network.
-- 2006 - Implementing Microsoft Internet Security and Acceleration (ISA) Server 2004.
+- Designing Security for a Microsoft Windows Server 2003 Network.
+- Implementing and Administering Security in a Microsoft Windows Server 2003 Network.
+- Implementing Microsoft Internet Security and Acceleration (ISA) Server 2004.
 
 **Courses:**
-- 2024 - DevOps and Kubernetes. Practical intensive course.
-- 2010 - Securing Networks with Cisco ASA Advanced.
-- 2011 - Designing a Messaging Infrastructure Using Microsoft Exchange Server 2007.
-- 2010 - Designing and Managing a Windows Public Key Infrastructure.
-- 2011 - Configuring and Troubleshooting Windows Server 2008 R2 AD Domain Services.
+- DevOps and Kubernetes. Practical intensive course.
+- Securing Networks with Cisco ASA Advanced.
+- Designing a Messaging Infrastructure Using Microsoft Exchange Server 2007.
+- Designing and Managing a Windows Public Key Infrastructure.
+- Configuring and Troubleshooting Windows Server 2008 R2 AD Domain Services.
