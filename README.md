@@ -1,9 +1,6 @@
-# Shkvarenko Yuriy
+# Shkvаrenko Yuriy
 ### DevOps Engineer/Senior System Administrator
-**Location:** Cobourg, ON, Canada  
-**Phone:** +1-437-553-2277  
 **Email:** [shkvarenko@gmail.com](mailto:shkvarenko@gmail.com)  
-**GitHub:** [github.com/cipgen](https://github.com/cipgen)
 
 Experienced system administrator/DevOps with 10 years of practical experience in building and supporting server and network infrastructure with a deep understanding of information security. Possesses expert skills in using Kubernetes for container management and implementing CI/CD practices.
 
