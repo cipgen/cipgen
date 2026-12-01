@@ -6,7 +6,7 @@
 
 </div>
 
-Two decades in tech. Started in server rooms, moved through clusters, Kubernetes and CI/CD, ran penetration tests and security audits for large companies, built and exited businesses. For the past four years: launching AI-driven products and startups, training models, and helping teams put AI into production.
+Serial founder with two decades in tech. Started in server rooms, moved through clusters, Kubernetes and CI/CD, ran penetration tests and security audits for large companies, built and exited businesses. For the past four years: launching AI-driven products and startups, training models, and helping teams put AI into production.
 
 <div align="center">
 
@@ -43,18 +43,21 @@ One of my core tracks alongside infrastructure and data: I know how systems are 
 
 ## Before — infrastructure, DevOps, product
 
-**DevOps & team lead, game development** · 3 years
-- Assembled a team on short notice for four parallel projects; all shipped on time and on budget. Released 10+ games in two years.
+**Team lead & DevOps, mobile games** · 3 years
+- Launched a mobile game studio for bloggers inside a media company; built a 10+ developer team on short notice and shipped 12 games in 18 months.
+- Metric-driven game selection, technical specs, game economy and difficulty balance.
 - Built CI/CD from scratch: ~30% faster development cycle, fully documented pipelines and recovery runbooks.
 - Analytics and crash reporting: −30% crashes, +50% user retention.
-- Multi-network ad mediation: +70% ad revenue.
+- Ad mediation and waterfalls across 7+ networks: +70% ad revenue.
 
-**Founder ventures, media & e-commerce** · 4 years
-- Co-founded an animation studio: 15+ YouTube channels, 3M+ subscribers, 11 Silver and 1 Gold Play Button, content licensed to TV.
-- Co-founded a consumer goods brand (manufactured in China, sold on Amazon US): $800K in revenue within 18 months; exited through a sale of the brand.
-- Data-driven growth: hypothesis testing, paid acquisition (Google Ads, Amazon PPC), ROI optimization.
+**Founder ventures — media, e-commerce, mobile games** · 2013 – 2020
+- Launched 100+ YouTube channels; built an animation channel network in 8+ languages with 3M+ subscribers, 11 Silver and 1 Gold Play Button, content licensed to TV. Taught courses on YouTube growth.
+- Co-founded a consumer goods brand (manufactured in China, sold on Amazon US): $800K in revenue within 18 months; exited through a sale of the brand. Ran online stores.
+- Built our own mobile game, grew its revenue 30× in six months and sold it.
+- Performance marketing with large budgets: Google Ads, Facebook Ads, Amazon PPC, Google UAC, ASO; chatbots on ManyChat.
 
-**Enterprise infrastructure & security** · 10 years
+**Enterprise infrastructure & security** · 2005 – 2015
+- Led network and Windows server departments; ran networks of 100+ switches and Cisco ASA VPN across 100+ sites.
 - Migrated 150+ workstations to VDI on Hyper-V failover clusters: −30% hardware cost, 2× faster recovery.
 - Server virtualization with HA clustering; network core upgrade (Cisco Catalyst 6500, ASA VPN).
 - Automated Cisco provisioning, cutting device setup time from 30 minutes to 2.
