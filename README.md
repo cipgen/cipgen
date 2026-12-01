@@ -43,7 +43,7 @@ One of my core tracks alongside infrastructure and data: I know how systems are 
 
 ## Before — infrastructure, DevOps, product
 
-**Team lead & DevOps, mobile games** · 3 years
+**Team lead & DevOps, mobile games** · 2 years
 - Launched a mobile game studio for bloggers inside a media company; built a 10+ developer team on short notice and shipped 12 games in 18 months.
 - Metric-driven game selection, technical specs, game economy and difficulty balance.
 - Built CI/CD from scratch: ~30% faster development cycle, fully documented pipelines and recovery runbooks.
