@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:134e5e,100:2dd4bf&height=220&section=header&text=From%20bare%20metal%20to%20AI%20agents&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=AI%20Products%20%C2%B7%20Security%20%C2%B7%20Infrastructure%20%C2%B7%20DevOps&descSize=16&descAlignY=56&animation=fadeIn" alt="From bare metal to AI agents" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=AI+products+%26+startups;Penetration+testing+%C2%B7+security+audits;AI+consulting+%C2%B7+custom+model+training;Agentic+systems+%C2%B7+LLM+pipelines;Two+decades+of+infrastructure+%26+DevOps" alt="AI products & startups · Penetration testing & security audits · AI consulting · Agentic systems · Infrastructure & DevOps" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=AI+products+%26+startups;Penetration+testing+%C2%B7+security+audits;AI+consulting+%C2%B7+custom+model+training;Agentic+systems+%C2%B7+LLM+pipelines;Two+decades+in+tech" alt="AI products & startups · Penetration testing & security audits · AI consulting · Agentic systems · Two decades in tech" />
 
 </div>
 
@@ -10,7 +10,7 @@ Serial founder with two decades in tech. Started in server rooms, moved through 
 
 <div align="center">
 
-`Enterprise IT & security` → `DevOps & cloud` → `Media & e-commerce ventures` → `AI products & startups`
+`Enterprise IT & security` → `Media & e-commerce ventures` → `DevOps & mobile games` → `AI products & startups`
 
 </div>
 
@@ -43,7 +43,7 @@ One of my core tracks alongside infrastructure and data: I know how systems are 
 
 ## Before — infrastructure, DevOps, product
 
-**Team lead & DevOps, mobile games** · 2 years
+**Team lead & DevOps, mobile games** · 2020 – 2022
 - Launched a mobile game studio for bloggers inside a media company; built a 10+ developer team on short notice and shipped 12 games in 18 months.
 - Metric-driven game selection, technical specs, game economy and difficulty balance.
 - Built CI/CD from scratch: ~30% faster development cycle, fully documented pipelines and recovery runbooks.
@@ -52,7 +52,7 @@ One of my core tracks alongside infrastructure and data: I know how systems are 
 
 **Founder ventures — media, e-commerce, mobile games** · 2013 – 2020
 - Launched 100+ YouTube channels; built an animation channel network in 8+ languages with 3M+ subscribers, 11 Silver and 1 Gold Play Button, content licensed to TV. Taught courses on YouTube growth.
-- Co-founded a consumer goods brand (manufactured in China, sold on Amazon US): $800K in revenue within 18 months; exited through a sale of the brand. Ran online stores.
+- Ran online stores and co-founded a consumer goods brand (manufactured in China, sold on Amazon US): $800K in revenue within 18 months, then exited through a sale of the brand.
 - Built our own mobile game, grew its revenue 30× in six months and sold it.
 - Performance marketing with large budgets: Google Ads, Facebook Ads, Amazon PPC, Google UAC, ASO; chatbots on ManyChat.
 
