@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:134e5e,100:2dd4bf&height=220&section=header&text=From%20bare%20metal%20to%20AI%20agents&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Product%20and%20AI%20Systems%20Builder%20%C2%B7%20Infrastructure%20and%20DevOps&descSize=16&descAlignY=56&animation=fadeIn" alt="From bare metal to AI agents" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:134e5e,100:2dd4bf&height=220&section=header&text=From%20bare%20metal%20to%20AI%20agents&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=AI%20Products%20%C2%B7%20Security%20%C2%B7%20Infrastructure%20%C2%B7%20DevOps&descSize=16&descAlignY=56&animation=fadeIn" alt="From bare metal to AI agents" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=AI+products+%26+startups;AI+consulting+%C2%B7+custom+model+training;Agentic+systems+%C2%B7+LLM+pipelines;Two+decades+of+infrastructure+%26+DevOps" alt="AI products & startups · AI consulting · Agentic systems · Infrastructure & DevOps" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=AI+products+%26+startups;Penetration+testing+%C2%B7+security+audits;AI+consulting+%C2%B7+custom+model+training;Agentic+systems+%C2%B7+LLM+pipelines;Two+decades+of+infrastructure+%26+DevOps" alt="AI products & startups · Penetration testing & security audits · AI consulting · Agentic systems · Infrastructure & DevOps" />
 
 </div>
 
-Two decades in tech. Started in server rooms, moved through clusters, Kubernetes and CI/CD, built and exited businesses. For the past four years: launching AI-driven products and startups, training models, and helping teams put AI into production.
+Two decades in tech. Started in server rooms, moved through clusters, Kubernetes and CI/CD, ran penetration tests and security audits for large companies, built and exited businesses. For the past four years: launching AI-driven products and startups, training models, and helping teams put AI into production.
 
 <div align="center">
 
@@ -33,6 +33,14 @@ Four years of hands-on work with neural networks and dozens of projects taken fr
 - **Real-time data platform** — event-driven ingestion of marketplace data (AWS SQS / Lambda / S3 → PostgreSQL / TimescaleDB) feeding dashboards and AI agents.
 - **Prompt & model optimization** — systematic iteration on instructions, evaluation, and model selection to balance cost and quality.
 
+## Security — penetration testing & audits
+
+One of my core tracks alongside infrastructure and data: I know how systems are built — and how they get broken.
+
+- **Penetration testing** — a large volume of engagements: network perimeter, internal infrastructure, Active Directory, remote access.
+- **Security audits for large companies** — infrastructure, access control and data protection reviews, with findings turned into prioritized remediation plans.
+- **Security in AI systems** — guardrails and safety hooks that block dangerous agent actions, scoped access to production data and APIs.
+
 ## Before — infrastructure, DevOps, product
 
 **DevOps & team lead, game development** · 3 years
@@ -57,7 +65,7 @@ Four years of hands-on work with neural networks and dozens of projects taken fr
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,postgres,ts,react,aws,gcp,azure,docker,kubernetes,terraform,ansible,githubactions,gitlab,jenkins,prometheus,grafana,linux,powershell,mysql&perline=10" alt="Python, FastAPI, PostgreSQL, TypeScript, React, AWS, GCP, Azure, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, GitLab, Jenkins, Prometheus, Grafana, Linux, PowerShell, MySQL" />
+<img src="https://skillicons.dev/icons?i=py,fastapi,postgres,ts,react,aws,gcp,azure,docker,kubernetes,terraform,ansible,githubactions,gitlab,jenkins,prometheus,grafana,linux,kali,powershell&perline=10" alt="Python, FastAPI, PostgreSQL, TypeScript, React, AWS, GCP, Azure, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, GitLab, Jenkins, Prometheus, Grafana, Linux, Kali Linux, PowerShell" />
 
 </div>
 
@@ -65,7 +73,8 @@ Four years of hands-on work with neural networks and dozens of projects taken fr
 - **Backend & data:** Python, FastAPI, PostgreSQL, TimescaleDB, TypeScript, React
 - **Cloud & DevOps:** AWS (Lambda, SQS, S3), GCP, Azure, Docker, Kubernetes, Terraform, Ansible, ArgoCD, Flux, GitHub, GitLab, Jenkins
 - **Observability:** Prometheus, Grafana, OpenTelemetry
-- **Networking & security:** Cisco (Catalyst, ASA), HP ProCurve, TCP/IP, VLANs, routing, VPN, PKI, Active Directory, RADIUS
+- **Security:** penetration testing, security audits, Kali Linux, PKI, Active Directory security, RADIUS, VPN
+- **Networking:** Cisco (Catalyst, ASA), HP ProCurve, TCP/IP, VLANs, routing
 - **Systems:** Linux, Windows Server, macOS, Hyper-V, VMware, PowerShell, MSSQL, MySQL
 - **APIs & growth:** Amazon SP-API & Ads API, Google Ads, Firebase, ad mediation
 
