@@ -1,10 +1,18 @@
-# From bare metal to AI agents
+<div align="center">
 
-**Product & AI Systems Builder · Infrastructure & DevOps**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:134e5e,100:2dd4bf&height=220&section=header&text=From%20bare%20metal%20to%20AI%20agents&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Product%20and%20AI%20Systems%20Builder%20%C2%B7%20Infrastructure%20and%20DevOps&descSize=16&descAlignY=56&animation=fadeIn" alt="From bare metal to AI agents" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=AI+products+%26+startups;AI+consulting+%C2%B7+custom+model+training;Agentic+systems+%C2%B7+LLM+pipelines;Two+decades+of+infrastructure+%26+DevOps" alt="AI products & startups · AI consulting · Agentic systems · Infrastructure & DevOps" />
+
+</div>
 
 Two decades in tech. Started in server rooms, moved through clusters, Kubernetes and CI/CD, built and exited businesses. For the past four years: launching AI-driven products and startups, training models, and helping teams put AI into production.
 
+<div align="center">
+
 `Enterprise IT & security` → `DevOps & cloud` → `Media & e-commerce ventures` → `AI products & startups`
+
+</div>
 
 ---
 
@@ -47,6 +55,12 @@ Four years of hands-on work with neural networks and dozens of projects taken fr
 
 ## Stack
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,fastapi,postgres,ts,react,aws,gcp,azure,docker,kubernetes,terraform,ansible,githubactions,gitlab,jenkins,prometheus,grafana,linux,powershell,mysql&perline=10" alt="Python, FastAPI, PostgreSQL, TypeScript, React, AWS, GCP, Azure, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, GitLab, Jenkins, Prometheus, Grafana, Linux, PowerShell, MySQL" />
+
+</div>
+
 - **AI / LLM:** LLM APIs, custom model training & fine-tuning, GPU cloud (RunPod), multi-agent orchestration, Claude Code, MCP, semantic layers & text-to-SQL, prompt engineering, self-hosted TTS, image & video generation (Kling, Seedream, HeyGen)
 - **Backend & data:** Python, FastAPI, PostgreSQL, TimescaleDB, TypeScript, React
 - **Cloud & DevOps:** AWS (Lambda, SQS, S3), GCP, Azure, Docker, Kubernetes, Terraform, Ansible, ArgoCD, Flux, GitHub, GitLab, Jenkins
@@ -54,3 +68,23 @@ Four years of hands-on work with neural networks and dozens of projects taken fr
 - **Networking & security:** Cisco (Catalyst, ASA), HP ProCurve, TCP/IP, VLANs, routing, VPN, PKI, Active Directory, RADIUS
 - **Systems:** Linux, Windows Server, macOS, Hyper-V, VMware, PowerShell, MSSQL, MySQL
 - **APIs & growth:** Amazon SP-API & Ads API, Google Ads, Firebase, ad mediation
+
+## Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=cipgen&theme=dark&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" />
+  <img src="https://streak-stats.demolab.com?user=cipgen&hide_border=true&ring=0D9488&fire=0D9488&currStreakLabel=0D9488" alt="Contribution streak" />
+</picture>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cipgen/cipgen/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/cipgen/cipgen/output/github-snake.svg" alt="Contribution snake animation" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:134e5e,100:0f2027&height=110&section=footer" alt="" width="100%" />
