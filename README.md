@@ -1,89 +1,56 @@
-# Shkvаrenko Yuriy
-### DevOps Engineer/Senior System Administrator
-**Email:** [shkvarenko@gmail.com](mailto:shkvarenko@gmail.com)  
+# From bare metal to AI agents
 
-Experienced system administrator/DevOps with 10 years of practical experience in building and supporting server and network infrastructure with a deep understanding of information security. Possesses expert skills in using Kubernetes for container management and implementing CI/CD practices.
+**Product & AI Systems Builder · Infrastructure & DevOps**
 
-## Technical Skills
+Two decades in tech. Started in server rooms, moved through clusters, Kubernetes and CI/CD, built and exited businesses. For the past four years: launching AI-driven products and startups, training models, and helping teams put AI into production.
 
-- **Cloud Platforms:** GCP, Azure, Services, DevOps
-- **Tools:** GitHub, GitLab, Jenkins, Ansible, Terraform, ArgoCD, Flux
-- **Containerization:** Docker, Kubernetes
-- **Programming Language:** Python, PowerShell
-- **Monitoring:** Prometheus, Grafana, OpenTelemetry
-- **Scripting:** Python, PowerShell
-- **Networking:** Cisco, Cisco ASA, HP ProCurve, TCP/IP, VLANs, routing, switching
-- **Database:** MSSQL, MySQL
-- **OS:** Windows, Linux, MacOS
-- **Virtualization:** Hyper-V; VMware
+`Enterprise IT & security` → `DevOps & cloud` → `Media & e-commerce ventures` → `AI products & startups`
 
-## Work Experience
+---
 
-### Air Media-Tech, Kyiv, Ukraine / Project manager/DevOps engineer - GameDev (2020 – 2023)
-- Successfully formed a team of programmers on short notice to work on four launched projects. All projects met their deadlines and budgets while maintaining high-quality work.
-- Implemented a Continuous Integration and Continuous Deployment (CI/CD) system which accelerated the development process by 30%, increased reliability, and ensured a higher quality in the final product.
-- Documented all CI/CD processes including configurations, built and tested scripts, as well as recovery procedures after failures.
-- Integrated and configured Firebase to improve product metric indicators, leading to a 30% reduction in application failures on average and a 50% increase in user retention.
-- Successfully implemented mediation by integrating several advertising platforms to optimize revenue. Thanks to the effective distribution of advertising campaigns, advertising revenue increased by 70%.
-- Over two years, our team developed and successfully released more than 10 games demonstrating high productivity and a creative approach to creating unique gaming projects.
+## Now — startups, products & AI (2022 – present)
 
-### Self-Employer, Kyiv, Ukraine / Co-founder of YouTube channels (2016 – 2020)
-- In partnership, established a media studio focused on developing animated series.
-- Focused on distributing our content through the YouTube platform and actively worked on increasing our media assets on this platform.
+Four years of hands-on work with neural networks and dozens of projects taken from prototype to production. Today my focus is on launching products: market and data analysis, MVP, launch, iteration.
 
-**Key responsibilities:**
-- Analyzing metrics and testing hypotheses to expand the organic reach of the audience.
-- Launching advertising campaigns in Google AdWords with subsequent budget optimization.
+**Products & consulting**
+- **Startup & product launches** — several products in parallel, from market analysis and unit economics to MVP and a data-driven launch.
+- **AI consulting** — helping businesses find where AI actually pays off: use-case selection, architecture, model and cost decisions, implementation.
+- **Model training** — training and fine-tuning custom models; GPU workloads on RunPod and similar clouds.
 
-**Result:**
-- Created more than 15 YouTube channels with a total subscriber count of over 3 million.
-- Received 11 Silver and one Gold Play Button from YouTube. Content distribution on television.
+**What I've built**
+- **Autonomous content pipelines** — end-to-end long-form video production at scale: research → script → voice → visuals → metadata → publishing. Powered a multi-niche, multi-language channel network: historical reconstruction, true crime and crime comedy, biblical stories, life stories, motivation, finance. Evolved from no-code workflows to fully agentic orchestration.
+- **Self-hosted speech synthesis** — containerized TTS pipeline with chunked processing and automatic transcription-based verification; replaced paid commercial services.
+- **Agentic software development** — multi-agent coding workflows with specialized sub-agents, tiered project memory, spec-driven development, and safety hooks that block dangerous production actions.
+- **AI analytics over business data** — LLM agents that answer questions about sales, advertising and inventory through a semantic layer and deterministic tools (MCP), with text-to-SQL kept as a narrow fallback.
+- **Real-time data platform** — event-driven ingestion of marketplace data (AWS SQS / Lambda / S3 → PostgreSQL / TimescaleDB) feeding dashboards and AI agents.
+- **Prompt & model optimization** — systematic iteration on instructions, evaluation, and model selection to balance cost and quality.
 
-**Examples of channels:**
-- [Little Smart Kids](https://bit.ly/49D2oE3)
-- [Fire City Wheels](https://bit.ly/48koWbJ)
+## Before — infrastructure, DevOps, product
 
-### Amazon Seller / Co-founder of the ZoomX brand (2016 – 2020)
-- In partnership founded the brand ZoomX, specializing in the production of binoculars and monoculars with manufacturing facilities in China. Focused sales on Amazon US.
+**DevOps & team lead, game development** · 3 years
+- Assembled a team on short notice for four parallel projects; all shipped on time and on budget. Released 10+ games in two years.
+- Built CI/CD from scratch: ~30% faster development cycle, fully documented pipelines and recovery runbooks.
+- Analytics and crash reporting: −30% crashes, +50% user retention.
+- Multi-network ad mediation: +70% ad revenue.
 
-**Key responsibilities:**
-- Development and implementation of advertising campaigns to promote products.
-- Setup and management of pay-per-click (PPC) campaigns to maximize ROI.
-- Coordination of logistical processes to ensure efficient product delivery.
+**Founder ventures, media & e-commerce** · 4 years
+- Co-founded an animation studio: 15+ YouTube channels, 3M+ subscribers, 11 Silver and 1 Gold Play Button, content licensed to TV.
+- Co-founded a consumer goods brand (manufactured in China, sold on Amazon US): $800K in revenue within 18 months; exited through a sale of the brand.
+- Data-driven growth: hypothesis testing, paid acquisition (Google Ads, Amazon PPC), ROI optimization.
 
-**Result:**
-- Generated a turnover of $800,000 over a period of 1.5 years and made a strategic decision to sell the brand.
+**Enterprise infrastructure & security** · 10 years
+- Migrated 150+ workstations to VDI on Hyper-V failover clusters: −30% hardware cost, 2× faster recovery.
+- Server virtualization with HA clustering; network core upgrade (Cisco Catalyst 6500, ASA VPN).
+- Automated Cisco provisioning, cutting device setup time from 30 minutes to 2.
+- Deployed a PKI, replacing passwords with certificates for VPN and RDP access, file encryption and email signing.
+- Active Directory security: privileged-group change monitoring, auditing, RADIUS access control, GPO optimization.
 
-### NIKO, Kyiv, Ukraine / Senior System Administrator (2013 – 2015)
-- Designed and implemented a Virtual Desktop Infrastructure (VDI) project based on Hyper-V and Windows Failover Cluster. Migrated over 150 workstations to thin clients which reduced equipment costs by 30%, increased staff mobility, cut system recovery time by 50% after failures, and improved data protection by 35%.
-- Optimized group policies which sped up the deployment of software by 40%.
-- Implemented a RADIUS access control system, increasing data security by 25%.
-- Implemented monitoring and auditing of Active Directory, enabling real-time threat detection and prevention.
+## Stack
 
-### SUMATRA LTD, Kyiv, Ukraine / Senior System Administrator (2013 – 2015)
-- Successfully upgraded the network core to Cisco Catalyst 65xx and implemented Cisco ASA as a VPN server, improving network stability and security by 70%.
-- Automated the configuration process for Cisco 800 series equipment for automatic VPN configuration and operability checks, reducing equipment setup time from 30 minutes to 2 minutes.
-- Wrote a PowerShell script for monitoring changes in privileged Active Directory groups, allowing for quick responses to any AD security-related changes.
-- Successfully upgraded from MS ISA 2006 to MS TMG, improving system stability by 30%.
-- Implemented a server virtualization project from bare metal and created a failover cluster for high availability. This transformation increased system performance by 40%, reduced recovery time after failures by 70%, and optimized resource use, reducing equipment costs by 30%.
-- Deployed a Public Key Infrastructure (PKI), thereby enhancing the overall security level and moving to the use of certificates instead of passwords for access to Cisco VPN, remote desktop (RDP), file encryption, and digital signature of emails. This measure strengthened data protection by 50%, increased connection security by 40%, and reduced the risks associated with the use of passwords by 60%.
-
-## Previous IT Experience
-
-### Furshet, Kyiv, Ukraine / Department head, Windows Servers (2007 – 2008)
-
-### X-TEND developer, Kyiv, Ukraine / Senior System Administrator (2005 – 2007)
-
-## Education & Training
-
-**Certificates:**
-- Designing Security for a Microsoft Windows Server 2003 Network.
-- Implementing and Administering Security in a Microsoft Windows Server 2003 Network.
-- Implementing Microsoft Internet Security and Acceleration (ISA) Server 2004.
-
-**Courses:**
-- DevOps and Kubernetes. Practical intensive course.
-- Securing Networks with Cisco ASA Advanced.
-- Designing a Messaging Infrastructure Using Microsoft Exchange Server 2007.
-- Designing and Managing a Windows Public Key Infrastructure.
-- Configuring and Troubleshooting Windows Server 2008 R2 AD Domain Services.
+- **AI / LLM:** LLM APIs, custom model training & fine-tuning, GPU cloud (RunPod), multi-agent orchestration, Claude Code, MCP, semantic layers & text-to-SQL, prompt engineering, self-hosted TTS, image & video generation (Kling, Seedream, HeyGen)
+- **Backend & data:** Python, FastAPI, PostgreSQL, TimescaleDB, TypeScript, React
+- **Cloud & DevOps:** AWS (Lambda, SQS, S3), GCP, Azure, Docker, Kubernetes, Terraform, Ansible, ArgoCD, Flux, GitHub, GitLab, Jenkins
+- **Observability:** Prometheus, Grafana, OpenTelemetry
+- **Networking & security:** Cisco (Catalyst, ASA), HP ProCurve, TCP/IP, VLANs, routing, VPN, PKI, Active Directory, RADIUS
+- **Systems:** Linux, Windows Server, macOS, Hyper-V, VMware, PowerShell, MSSQL, MySQL
+- **APIs & growth:** Amazon SP-API & Ads API, Google Ads, Firebase, ad mediation
